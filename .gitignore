@@ -1,3 +1,6 @@
 prompts.html
 prompts.json
 ψ/learn/**/origin
+
+# Oracle vault symlink (points outside the repo; breaks GitHub Pages)
+ψ
